@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Image Gallery</h1>
+    <p class="intro">Click on any image to view it in a larger size.</p>
+
+    <div class="gallery">
+        <img src="https://picsum.photos/id/1015/400/300" alt="Mountain and lake view" onclick="openLightbox(0)">
+        <img src="https://picsum.photos/id/1016/400/300" alt="Nature landscape" onclick="openLightbox(1)">
+        <img src="https://picsum.photos/id/1018/400/300" alt="Forest and mountain" onclick="openLightbox(2)">
+        <img src="https://picsum.photos/id/1020/400/300" alt="Outdoor scenery" onclick="openLightbox(3)">
+    </div>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="close" onclick="closeLightbox()" aria-label="Close image viewer">&times;</button>
+        <button class="prev" onclick="changeImage(-1)" aria-label="Previous image">&#10094;</button>
+        <img id="lightbox-img" src="" alt="Selected gallery image">
+        <button class="next" onclick="changeImage(1)" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
