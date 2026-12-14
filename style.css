@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e8edf3;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    border: 1px solid #d7dee8;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(25, 45, 75, 0.12);
+}
+
+.calculator h1 {
+    text-align: center;
+    color: #214b78;
+    margin-bottom: 12px;
+    font-size: 32px;
+}
+
+.intro {
+    text-align: center;
+    color: #596579;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+.input-section {
+    margin-bottom: 24px;
+}
+
+.input-section label {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    color: #25364a;
+    margin-bottom: 10px;
+}
+
+.input-section input[type="range"] {
+    width: 100%;
+    accent-color: #3478b8;
+    cursor: pointer;
+}
+
+.input-section span {
+    display: block;
+    text-align: right;
+    margin-top: 8px;
+    color: #214b78;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #28649b;
+    color: #ffffff;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: 4px;
+}
+
+button:hover {
+    background: #1d4e7a;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #8bb9e6;
+    outline-offset: 3px;
+}
+
+.output-section {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f1f6fb;
+    border: 1px solid #d6e4f1;
+    border-radius: 10px;
+}
+
+.output-section h2 {
+    color: #214b78;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.output-section p {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 14px 0;
+    font-size: 17px;
+    color: #354256;
+}
+
+.output-section span {
+    color: #173f68;
+    font-weight: bold;
+    text-align: right;
+}
+
+.note {
+    margin-top: 20px;
+    color: #667386;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .calculator {
+        padding: 22px;
+    }
+
+    .calculator h1 {
+        font-size: 27px;
+    }
+
+    .output-section p {
+        font-size: 15px;
+    }
+}
